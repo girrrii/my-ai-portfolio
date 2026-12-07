@@ -486,7 +486,7 @@ def render_results_section(
     display_df["matched_skills"] = display_df["matched_skills"].apply(
         lambda items: ", ".join(items) if isinstance(items, list) and items else "none"
     )
-    st.dataframe(display_df, use_container_width=True, hide_index=True)
+    st.dataframe(display_df, width="stretch", hide_index=True)
 
     csv_bytes = ranked_df.to_csv(index=False).encode("utf-8")
     st.download_button(
@@ -654,7 +654,7 @@ def main() -> None:
     assert df is not None
     st.success(f"Validated **{len(df)}** candidate profiles (Bias Guard passed).")
     with st.expander("Preview Uploaded Candidates", expanded=False):
-        st.dataframe(df, use_container_width=True, height=240)
+        st.dataframe(df, width="stretch", height=240)
 
     st.subheader("2. Hard Filters (Pandas — Before AI Calls)")
     max_exp = float(df["experience_years"].max())
