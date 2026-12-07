@@ -1,0 +1,46 @@
+candidate_id,degree,experience_years,skills,projects,certifications
+CAND-001,B.Tech Computer Science,4,Python;SQL;Pandas;Power BI;Excel;Statistics,"Built automated sales KPI dashboard and churn cohort analysis pipeline",Microsoft Certified Data Analyst Associate
+CAND-002,M.Sc Statistics,3,Python;R;SQL;Tableau;A/B Testing;Regression,"Designed marketing attribution model and pricing experiment framework",Google Data Analytics Professional
+CAND-003,B.Sc Data Science,1,Python;SQL;Pandas;Matplotlib;Excel,"Analyzed e-commerce order funnel and customer retention metrics",none
+CAND-004,MBA Business Analytics,6,SQL;Power BI;Tableau;Excel;Stakeholder Management;KPI Reporting,"Led enterprise revenue forecasting and executive BI consolidation",Tableau Desktop Specialist
+CAND-005,BCA,2,Excel;SQL;Power BI;Google Sheets,"Created monthly inventory variance tracker for retail operations",none
+CAND-006,B.Tech Computer Science,5,Python;FastAPI;PostgreSQL;Docker;REST APIs;Redis;AWS,"Architected multi-tenant billing API serving 50k daily requests",AWS Certified Developer Associate
+CAND-007,B.E. Information Technology,7,Java;Spring Boot;Microservices;PostgreSQL;Kafka;Kubernetes;Docker,"Migrated monolithic order service to event-driven microservices",Oracle Certified Professional Java SE
+CAND-008,MCA,3,Python;Django;PostgreSQL;REST APIs;Celery;Linux,"Built asynchronous document ingestion and webhook notification service",none
+CAND-009,B.Tech Computer Science,1,Node.js;Express;MongoDB;JavaScript;REST APIs;Git,"Developed campus placement portal backend with JWT authentication",Meta Back-End Developer Certificate
+CAND-010,B.Tech Electronics,4,Python;Flask;MySQL;Docker;CI/CD,"Maintained internal telemetry REST APIs and automated test suite",Docker Certified Associate
+CAND-011,M.Tech AI & ML,5,Python;PyTorch;Scikit-learn;NLP;Transformers;MLflow;Docker;FastAPI,"Trained semantic search reranker and deployed inference microservice",AWS Certified Machine Learning Specialty
+CAND-012,M.Tech AI & ML,3,Python;TensorFlow;Keras;Computer Vision;OpenCV;Docker,"Built defect detection pipeline for manufacturing visual inspection",TensorFlow Developer Certificate
+CAND-013,B.Tech Computer Science,2,Python;Scikit-learn;Pandas;XGBoost;SQL;Feature Engineering,"Implemented credit default risk scoring model with SHAP explainability",DeepLearning.AI Machine Learning Specialization
+CAND-014,B.Sc Data Science,0,Python;Pandas;Scikit-learn;Jupyter;SQL,"Completed capstone movie recommendation engine using collaborative filtering",none
+CAND-015,M.Sc Statistics,6,Python;PyTorch;Scikit-learn;Time Series;Airflow;SQL;AWS,"Productionized demand forecasting pipeline across 200+ regional SKUs",AWS Certified Data Analytics Specialty
+CAND-016,B.Tech Computer Science,8,Python;Go;PostgreSQL;Redis;Kubernetes;gRPC;Terraform,"Scaled high-throughput payment gateway backend and observability stack",Certified Kubernetes Administrator
+CAND-017,B.E. Information Technology,2,SQL;Python;Airflow;dbt;Snowflake;ETL,"Automated daily warehouse ingestion from CRM and billing sources",dbt Analytics Engineering Certification
+CAND-018,MBA Business Analytics,4,SQL;Python;Tableau;Looker;A/B Testing;Product Analytics,"Analyzed subscription funnel drop-offs improving trial conversion",Google Data Analytics Professional
+CAND-019,B.Tech Computer Science,0,Java;SQL;HTML;CSS;Git,"Built library management CLI and basic REST CRUD service in college",none
+CAND-020,MCA,5,Python;FastAPI;LangChain;RAG;Vector Databases;Docker;PostgreSQL,"Built enterprise policy QA assistant with hybrid retrieval and evals",none
+CAND-021,B.Tech Electronics,9,Java;Spring Boot;Oracle DB;Kafka;AWS;System Design,"Designed settlement reconciliation engine for banking integrations",AWS Certified Solutions Architect Associate
+CAND-022,B.Sc Data Science,3,Python;SQL;Power BI;Pandas;NumPy;ETL,"Consolidated multi-branch healthcare claims data into weekly dashboards",Microsoft Certified Power BI Data Analyst
+CAND-023,BCA,1,HTML;CSS;JavaScript;React;Tailwind CSS,"Built responsive portfolio website and task manager frontend",none
+CAND-024,B.Tech Computer Science,4,Python;PyTorch;LangChain;Hugging Face;FastAPI;Docker,"Fine-tuned domain classification model and exposed batch scoring API",Hugging Face NLP Course Certificate
+CAND-025,M.Sc Statistics,2,R;SQL;Excel;SPSS;Hypothesis Testing,"Conducted survey data cleaning and ANOVA reporting for market research",none
+CAND-026,B.E. Information Technology,6,Node.js;TypeScript;PostgreSQL;GraphQL;Docker;AWS,"Led backend rewrite of scheduling platform with role-based access control",AWS Certified Developer Associate
+CAND-027,B.Tech Computer Science,3,Python;Selenium;Pytest;CI/CD;Postman;SQL,"Automated regression API and UI test suites reducing release cycle time",ISTQB Certified Tester Foundation
+CAND-028,M.Tech AI & ML,7,Python;PyTorch;LLMs;MLOps;Kubernetes;Kubeflow;Spark;AWS,"Built distributed training and model registry platform for NLP teams",Certified Kubernetes Application Developer
+CAND-029,MCA,2,Python;Pandas;SQL;Scikit-learn;Streamlit,"Developed interactive customer segmentation explorer for retail dataset",none
+CAND-030,B.Tech Computer Science,10,Python;Java;Microservices;Kafka;PostgreSQL;Redis;AWS;System Design,"Architected distributed notification and audit logging infrastructure",AWS Certified Solutions Architect Professional
+CAND-031,B.Sc Data Science,4,SQL;Snowflake;dbt;Python;Airflow;Looker,"Built star-schema analytics marts and automated data quality tests",SnowPro Core Certification
+CAND-032,MBA Business Analytics,1,Excel;PowerPoint;SQL;Tableau,"Prepared quarterly market sizing reports and competitor benchmarks",none
+CAND-033,B.Tech Electronics,3,C++;Python;Linux;Docker;Embedded Systems,"Wrote firmware telemetry parser and local SQLite diagnostics tool",none
+CAND-034,B.E. Information Technology,5,Python;Django;FastAPI;PostgreSQL;Docker;AWS;Pytest,"Built healthcare appointment API with audit trails and automated tests",Python Institute PCPP
+CAND-035,M.Sc Statistics,4,Python;SQL;PyTorch;Causal Inference;Experimentation;Pandas,"Evaluated pricing elasticity and uplift models for e-commerce",none
+CAND-036,BCA,3,PHP;Laravel;MySQL;JavaScript;REST APIs,"Maintained legacy B2B order portal and payment webhook handlers",none
+CAND-037,B.Tech Computer Science,2,Python;SQL;Pandas;Power BI;Scikit-learn,"Built telecom churn dashboard and baseline logistic regression model",Google Data Analytics Professional
+CAND-038,M.Tech AI & ML,1,Python;PyTorch;Transformers;FastAPI;Git,"Built academic research paper summarizer using open-weight LLMs",DeepLearning.AI Generative AI with LLMs
+CAND-039,B.Tech Computer Science,11,Java;Go;Kubernetes;PostgreSQL;Kafka;Terraform;AWS,"Led platform engineering team scaling multi-region backend services",Certified Kubernetes Administrator
+CAND-040,B.Sc Data Science,2,SQL;Excel;Tableau;Python;Statistics,"Created regional supply chain delay tracker and SLA compliance report",Tableau Certified Data Analyst
+CAND-041,MCA,6,Python;FastAPI;PostgreSQL;Celery;Redis;Docker;CI/CD,"Engineered high-volume invoice extraction and validation backend",AWS Certified Developer Associate
+CAND-042,B.Tech Electronics,12,Python;Spark;Airflow;Snowflake;AWS;SQL;Data Governance,"Directed enterprise data lake migration and compliance lineage framework",Databricks Certified Data Engineer Professional
+CAND-043,B.E. Information Technology,0,Python;SQL;Git;Pandas,"Completed internship automating CSV cleanup scripts and basic SQL reports",none
+CAND-044,B.Tech Computer Science,3,Python;SQL;Pandas;Power BI;Scikit-learn;Docker,"Built retail demand dashboard and inventory reorder prediction API",AWS Certified Cloud Practitioner
+CAND-045,B.Tech Computer Science,3,Python;SQL;Pandas;Power BI;Scikit-learn;Docker,"Built retail demand dashboard and inventory reorder prediction API",AWS Certified Cloud Practitioner
