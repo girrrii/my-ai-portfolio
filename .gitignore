@@ -1,6 +1,8 @@
 # Secrets and environment
 .env
+**/.env
 .streamlit/secrets.toml
+**/.streamlit/secrets.toml
 
 # Python
 __pycache__/
