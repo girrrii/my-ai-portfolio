@@ -35,4 +35,3 @@
 - [x] Three productivity samples are included: summary, email, and slide outline ([`3-productivity/`](3-productivity/))
 - [x] Individual mini-project files and evidence are included in the repository ([`4-ai-mini-project/`](4-ai-mini-project/))
 - [x] Reflection note is complete ([`5-reflection.md`](5-reflection.md))
-- [ ] Push repository to GitHub & submit GitHub link (plus Streamlit Community Cloud URL) to the trainer
